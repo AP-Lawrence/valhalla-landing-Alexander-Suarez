@@ -6,7 +6,7 @@ Landing page corporativa para **Valhalla**, una startup de Medellín especializa
 - **Clan:** Ritchie
 - **Cohorte:** 8+
 - **Repositorio en GitHub:** [https://github.com/AP-Lawrence/valhalla-landing-Alexander-Suarez](https://github.com/AP-Lawrence/valhalla-landing-Alexander-Suarez)
-- **Sitio publicado (GitHub Pages):** [https://ap-lawrence.github.io/valhalla-landing-Alexander-Suarez/#testimonial-1]([https://tu-usuario.github.io/valhalla-landing-nombre-apellido/](https://ap-lawrence.github.io/valhalla-landing-Alexander-Suarez/))
+- **Sitio publicado (GitHub Pages):** [https://ap-lawrence.github.io/valhalla-landing-Alexander-Suarez/#testimonial-1]([https://tu-usuario.github.io/valhalla-landing-nombre-apellido/](https://ap-lawrence.github.io/valhalla-landing-Alexander-Suarez/)
 
 ---
 
